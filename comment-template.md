@@ -3,7 +3,7 @@
 **Draft Regulations for Use of Artificial Intelligence in Courts, 2026**
 Supreme Court of India, Artificial Intelligence Committee
 
-**Submit by: 20 June 2026**
+**Consultation status: Closed (original submission deadline: 20 June 2026; archived for reference and post-consultation adaptation)**
 **Email: `office.regcc@sci.nic.in`**
 **Addressee: The Member Secretary, AI Committee, Supreme Court of India**
 
@@ -13,7 +13,7 @@ Supreme Court of India, Artificial Intelligence Committee
 > 1. Fork this repo
 > 2. Fill in the sections below — keep what you agree with, modify what you don't, add what's missing
 > 3. Convert to PDF on your letterhead
-> 4. Email to `office.regcc@sci.nic.in` by 20 June 2026
+> 4. Email to `office.regcc@sci.nic.in` *(note: the 20 June 2026 consultation window has closed; adapt for post-consultation submissions or AI Committee engagement under §33(6))*
 > 5. If you file a comment based on this template, consider opening a PR back to this repo with your additions
 >
 > The sections marked `[OPTIONAL]` can be deleted. The sections marked `[RECOMMENDED]` are the ones the SC AI Committee is most likely to read.
@@ -56,15 +56,15 @@ The phased notification mechanism (§1(2)) is prudent. High Courts differ in inf
 
 [RECOMMENDED]
 
-The principles at §§4–17 — human primacy, rule of law, fairness, transparency, explainability, accountability, auditability, data protection, purpose limitation, proportionality, inclusivity, data integrity, cyber security, and the presumption in favour of responsible AI adoption — form an excellent normative foundation. They align with international best practice (EU AI Act, UK Judiciary AI Guidance, UNESCO AI Ethics Recommendation) while being tailored to Indian constitutional values.
+The principles at §§4–17 — human primacy and judicial independence, rule of law, fairness and non-discrimination, transparency and explainability, accountability, auditability and continuous oversight, data protection and privacy, purpose limitation, proportionality, inclusivity and accessibility, data integrity, cyber security, presumption in favour of responsible AI adoption, and innovation over restraint — form an excellent normative foundation. They align with international best practice (EU AI Act, UK Judiciary AI Guidance, UNESCO AI Ethics Recommendation) while being tailored to Indian constitutional values.
 
-**Suggestion:** §17 (presumption in favour of responsible AI adoption) is particularly important. It should be strengthened with an explicit statement that *uncertainty about compliance shall not be a ground for refusing to pilot AI tools that prima facie satisfy the Chapter II principles* — otherwise the default posture may become "wait for perfect clarity," which stifles the innovation the draft correctly values.
+**Suggestion:** §§16–17 (presumption in favour of responsible AI adoption; innovation over restraint) are particularly important. They should be strengthened with an explicit statement that *uncertainty about compliance shall not be a ground for refusing to pilot AI tools that prima facie satisfy the Chapter II principles* — otherwise the default posture may become "wait for perfect clarity," which stifles the innovation the draft correctly values.
 
-### A3. The GenAI disclosure rule (§3(y))
+### A3. The GenAI disclosure rule (§3(y) and §43(3))
 
 [RECOMMENDED]
 
-The mandatory disclosure requirement for GenAI-generated content — "no such GenAI-generated content shall be filed or produced before any Court, without mandatory disclosure of its origin and verification through a designated centralised mechanism" — is the single most operationally significant provision in the draft.
+The mandatory disclosure requirement for GenAI-generated content — "no such GenAI-generated content shall be filed or produced before any Court, without mandatory disclosure of its origin and verification through a designated centralised mechanism" (§3(y)), operationalised at filing through §43(3) and Annexure-I (formats referenced in the draft remain to be published) — is one of the most operationally significant provisions in the draft.
 
 **Suggestion:** The disclosure header format should be standardised by the Apex Body. A suggested format:
 
@@ -93,19 +93,19 @@ This header, placed at the top of every AI-assisted filing, satisfies the disclo
 
 [RECOMMENDED]
 
-The prohibited-use provision (§19 — no autonomous adjudication, no replacement of human judicial discretion) is well-drafted and necessary. It draws a bright line: AI assists, humans decide.
+The prohibited-use provision (§20 — no autonomous adjudication, no risk-scoring or profiling, no unapproved training on personal data) is well-drafted and necessary. It draws a bright line: AI assists, humans decide.
 
-**Suggestion:** The Appropriate Authority's power to identify permissible uses (§18) should include a **sandbox mechanism** — a time-limited, supervised pilot framework where new AI use-cases can be tested before formal inclusion in the permissible-use schedule. This avoids the deadlock where a use-case cannot be tested because it is not yet permitted, and cannot be permitted because it has not been tested.
+**Suggestion:** The Appropriate Authority's power to identify and approve permissible uses (§§18–19) should include a **sandbox mechanism** — a time-limited, supervised pilot framework where new AI use-cases can be tested before formal inclusion in the permissible-use schedule. This avoids the deadlock where a use-case cannot be tested because it is not yet permitted, and cannot be permitted because it has not been tested.
 
 ### B3. Institutional Mechanism (Chapter IV, §§22–34)
 
 The institutional architecture is thorough. Two observations:
 
-1. **Technical Committee (§24):** Should include at least one member with hands-on experience building or deploying legal-AI systems. Theoretical AI expertise is different from operational expertise.
+1. **Technical Committee (§27):** Should include at least one member with hands-on experience building or deploying legal-AI systems. Theoretical AI expertise is different from operational expertise.
 
-2. **AI Committees at each Court (§29):** The composition should include a practising advocate with AI literacy. Advocates are the primary users of court-facing AI (for drafting, filing, and research); their perspective should be institutionalised.
+2. **AI Committees (§33):** The composition should include a practising advocate with AI literacy. Advocates are the primary users of court-facing AI (for drafting, filing, and research); their perspective should be institutionalised.
 
-### B4. AI Register (§35)
+### B4. AI Register (§37)
 
 [RECOMMENDED]
 
@@ -114,15 +114,15 @@ The AI Register is the backbone of the oversight framework. It should be:
 - **Machine-readable** (JSON/API-accessible, not only PDF)
 - **Standardised** (a prescribed format from the Apex Body)
 
-A suggested registration format is set out in Part C.
+A suggested registration format is set out in Part C (Section C5).
 
-### B5. AI Content Verification Authority (§39)
+### B5. AI Content Verification Authority (§44)
 
 [OPTIONAL — include if you have technical views]
 
 This is the most ambitious infrastructure provision in the draft. A centralised verification authority for GenAI content is unprecedented globally. The draft leaves the mechanism undesigned — which is correct at the regulation stage, but the implementation challenge is significant.
 
-**Suggestion:** The Verification Authority should be designed as a **lightweight API-driven service**, not a heavyweight bureaucratic body. A plugin or integration point that Court filing systems can call — "verify this content" → returns a verification token. The Pseudonymisation Gateway model (centralised service, API-driven, privacy-preserving by design) is a reference architecture worth studying.
+**Suggestion:** The Verification Authority should be designed as a **lightweight API-driven service**, not a heavyweight bureaucratic body. A plugin or integration point that Court filing systems can call — "verify this content" → returns a verification token. While the separate `pseudonymisation-gateway` repository is a local/self-hosted manual tool rather than a hosted centralised service, a lightweight stateless verification API pattern is worth studying for the Verification Authority.
 
 ### B6. Engagement of Private Entities (§46)
 
@@ -141,9 +141,9 @@ This is the most ambitious infrastructure provision in the draft. A centralised 
 The following existing tools are aligned with the draft's requirements and may serve as reference points for the Apex Body and Technical Committee:
 
 ### C1. Pseudonymisation Gateway
-- **Alignment:** §3(k) Anonymisation, §3(t) Data minimisation, §47 DPDP Act compliance
-- **What it does:** Replaces party names, case numbers, and identifying details with structural placeholders before AI processing; re-substitutes real values before filing
-- **Status:** Operational, open-source
+- **Alignment:** §3(t) Data minimisation, §47 DPDP Act compliance (note: reversible pseudonymisation, not §3(k) irreversible anonymisation)
+- **What it does:** Separate local/self-hosted repository that can be used manually to replace party names, case numbers, and identifying details with structural placeholders before AI processing and re-substitute real values before filing. Not called automatically by the drafting plugins (which send loaded case documents to the AI model you use, Claude or Gemini, where `[Placeholder]` labels in `case-facts.md` are a drafting aid, not a privacy control).
+- **Status:** Operational standalone repo, open-source (optional manual pre-processing step)
 
 ### C2. wolfgang_rush plugin family (14 plugins, 39+ pleading types)
 - **Alignment:** §3(q) Court process (drafting), §3(i) AI System, §3(zb) HITL, §3(z) Hallucination prevention
@@ -160,6 +160,24 @@ The following existing tools are aligned with the draft's requirements and may s
 - **What it does:** Multi-jurisdictional AI-assisted legal drafting and research
 - **Status:** v0.1.0, operational with first-user evidence from practising-advocate use, 2026
 
+### C5. Suggested AI Register Entry Format (§37)
+```json
+{
+  "tool_name": "<plugin-or-system-name>",
+  "version": "<semver>",
+  "vendor_or_maintainer": "<name-and-license>",
+  "approved_court_processes": ["<e.g., drafting, legal_research, citation_verification>"],
+  "capabilities": ["<short list>"],
+  "known_limitations": ["<e.g., English-only, external LLM inference>"],
+  "training_data_and_model_provenance": "<model-provider / open-weight details; no fine-tuning on court data>",
+  "chapter_ii_compliance_status": {"§§4-17": "<summary>"},
+  "teia_status": "<pre-deployment / post-deployment assessment reference (§3(v), §35)>",
+  "designated_officer": "<court-nominated officer name/role (§3(u))>",
+  "audit_status": "<last-audit-date and auditor (§38)>",
+  "incident_database_ref": "<§39 incident log identifier>"
+}
+```
+
 ---
 
 ## Part D: Additional Suggestions
@@ -167,13 +185,13 @@ The following existing tools are aligned with the draft's requirements and may s
 [OPTIONAL]
 
 ### D1. Sandbox provision
-See B2 above. A sandbox mechanism in §18 would accelerate adoption and generate evidence for the permissible-use schedule.
+See B2 above. A sandbox mechanism in §§18–19 (building on controlled environment testing under §36) would accelerate adoption and generate evidence for the permissible-use schedule.
 
 ### D2. Open-source preference
 The procurement framework (§46) should include a preference for open-source tools where functionality and security are equivalent. Open-source tools are auditable, forkable, and avoid vendor lock-in — all properties that serve the judiciary's long-term interests.
 
 ### D3. Multilingual obligations
-The inclusivity principle (§14) should be strengthened with a concrete multilingual obligation: AI tools deployed in High Courts should support the official language(s) of that Court's state within a reasonable timeline.
+The inclusivity and accessibility principle (§13) should be strengthened with a concrete multilingual obligation: AI tools deployed in High Courts should support the official language(s) of that Court's state within a reasonable timeline.
 
 ### D4. Training mandate
 §49 (Capacity Building) should require that every advocate filing AI-assisted content has completed a prescribed AI-literacy module. This is the logical counterpart to the GenAI disclosure rule — disclosure is meaningful only if the disclosing advocate understands what they are disclosing.
@@ -204,4 +222,4 @@ Sincerely,
 - [ ] Converted to PDF
 - [ ] Emailed to `office.regcc@sci.nic.in`
 - [ ] Subject line: "Stakeholder Comments on the Draft Regulations for Use of Artificial Intelligence in Courts, 2026"
-- [ ] Submitted by 20 June 2026
+- [ ] Adapted for post-consultation submission (original 20 June 2026 consultation window closed)

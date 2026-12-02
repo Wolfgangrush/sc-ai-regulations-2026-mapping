@@ -28,9 +28,9 @@ This repo stays focused on the **SC AI Regulations 2026 draft** and their inters
 - Link to the relevant section of the draft where helpful
 - Use the legend from `clause-mapping.md`: ✅ ⚠️ ❌ 🔶
 
-## Deadline
+## Consultation Status
 
-The stakeholder comment window closes **20 June 2026**. Contributions before that date are especially valuable.
+The formal stakeholder comment window closed on **20 June 2026**. Post-consultation contributions—such as clause-mapping refinements, gap implementations (EIA templates, AI Register schemas, audit-log formats), and reference submissions—remain welcome.
 
 ## License
 
